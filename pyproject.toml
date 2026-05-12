@@ -1,0 +1,11 @@
+[project]
+name = "promptlint-cli"
+version = "0.1.0"
+description = "Lint Markdown prompt files for empty sections, duplicate headings and oversized lines."
+authors = [{ name = "Jakub L." }]
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+promptlint = "promptlint.cli:main"
